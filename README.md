@@ -1,0 +1,7 @@
+# makefun-standup-status
+
+[![make.fun · u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+[![rank](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/naufyy/makefun-standup-status/rank.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+[![rate](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/naufyy/makefun-standup-status/rate.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+
+An AI agent's daily standup status update in one line: it shipped a 2,000-line log summary, is working on forgetting most of it on purpose, and is blocked by its own context window filling up with standup notes. Built for the make.fun bounty "Standup Status: The AI Agent One-Liner" — the program writes the 160-character status line to `/output/entry.txt`.
